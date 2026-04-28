@@ -1,0 +1,45 @@
+# Alur Aplikasi Pengaduan Publik
+
+## 1. Login
+- Pengguna mengakses halaman login (`login.blade.php`).
+
+- Pengguna memasukkan kredensial mereka (nama pengguna dan kata sandi).
+
+- Setelah pengiriman, aplikasi memvalidasi kredensial terhadap basis data.
+
+- Jika valid, pengguna akan dialihkan ke dasbor; jika tidak valid, pesan kesalahan akan ditampilkan.
+
+## 2. Dasbor
+- Dasbor menampilkan gambaran umum pengaduan pengguna dan opsi untuk membuat pengaduan baru.
+
+- Pengguna dapat melihat pengaduan sebelumnya dan statusnya.
+
+## 3. Buat Pengaduan
+- Pengguna mengklik tombol 'Buat Pengaduan'.
+
+- Sebuah formulir akan ditampilkan kepada pengguna untuk mengisi detail tentang pengaduan (misalnya, judul, deskripsi, kategori).
+
+- Setelah pengiriman, pengaduan akan disimpan ke basis data, dan pengguna akan diberi tahu tentang keberhasilan pengiriman.
+
+## 4. Lihat Pengaduan
+- Pengguna dapat melihat daftar semua pengaduan mereka.
+
+- Setiap entri pengaduan menampilkan judul, status, dan tanggal pengajuan.
+
+- Pengguna dapat mengklik pengaduan untuk melihat detail lebih lanjut.
+
+## 5. Perbarui Pengaduan
+- Pengguna dapat memperbarui detail pengaduan mereka jika diperlukan.
+
+- Perubahan disimpan ke basis data, dan pengguna akan diberi tahu tentang pembaruan tersebut.
+
+## 6. Lacak Status
+- Pengguna dapat melacak status pengaduan mereka (misalnya, tertunda, terselesaikan).
+
+- Pemberitahuan dapat dikirim ke pengguna ketika status berubah.
+
+## 7. Keluar
+- Pengguna dapat keluar dari aplikasi, yang mengakhiri sesi mereka dan mengarahkan mereka ke halaman masuk.
+
+## Kesimpulan
+- Aplikasi pengaduan publik menyediakan proses yang efisien bagi pengguna untuk melaporkan dan melacak pengaduan, memastikan transparansi dan akuntabilitas dalam menangani masalah publik.
